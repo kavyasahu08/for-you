@@ -1,5 +1,5 @@
 // EDIT HERE: put an image file name or link in src, and change the captions
-const PHOTOS=[{"src": "photo1.jpg", "text": "That side-eye says everything"}, {"src": "photo2.jpg", "text": "Just us, under the gulmohar"}, {"src": "photo3.jpg", "text": "Our Christmas slow dance"}, {"src": "photo4.jpg", "text": "Our hands, our colours"}];
+const PHOTOS=[{"src": "photo1.jpg", "text": "That side-eye says everything"}, {"src": "photo2.jpg", "text": "our THE PHOTO"}, {"src": "photo3.jpg", "text": "Our Christmas Photo"}, {"src": "photo4.jpg", "text": "Our hands, our colours"}];
 const REASONS=["youre my sweet pretty baby you deserve the world","i love you to the moon and back","im always here for you no matter what the situation is","run to me when the world gets heavy baby ill be your comfort"];
 const $=s=>document.querySelector(s);
 PHOTOS.forEach((p,i)=>{const f=document.createElement('figure'),d=document.createElement('div'),c=document.createElement('figcaption');
